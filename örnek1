@@ -1,0 +1,14 @@
+<script>
+document.getElementById("demo").innerHTML="My First JavaScript";
+</script>
+
+let vizeNotu=85;
+let finalNotu=90;
+
+if(vizeNotu>50){
+console.log("Başarılı!");}
+
+
+const baslik = document.getElementById("anaBaslik");
+baslik.style.color=#dc345";
+baslik.textContent="Seçiciler başarıyla çalıştı";
